@@ -1,12 +1,12 @@
 {
   "manifest_version": 3,
-  "name": "WarhammerTV: beste Qualität",
+  "name": "WarhammerTV: Best Quality",
   "version": "1.1",
-  "description": "Hält Videos auf warhammertv.com in der höchsten Auflösung und lädt bis zu 5 Minuten vor.",
+  "description": "Keeps videos on warhammertv.com at the highest resolution and buffers up to 5 minutes ahead.",
   "content_scripts": [
     {
       "matches": ["https://warhammertv.com/*", "https://www.warhammertv.com/*"],
-      "js": ["qualitaet.js"],
+      "js": ["quality.js"],
       "run_at": "document_idle",
       "all_frames": true,
       "world": "MAIN"
